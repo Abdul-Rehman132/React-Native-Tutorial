@@ -10,12 +10,17 @@ buildscript {
     repositories {
         google()
         mavenCentral()
+        // ✅ Add Gradle Plugins repo (needed for react-native-firebase plugin)
+        maven { url "https://plugins.gradle.org/m2/" }
     }
     dependencies {
-        classpath("com.android.tools.build:gradle")
+        classpath("com.android.tools.build:gradle:8.5.2") // ✅ specify latest stable
         classpath("com.facebook.react:react-native-gradle-plugin")
-        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.1.20") // ✅ specify version
+        classpath("com.google.gms:google-services:4.4.3")
     }
 }
 
+// Keep this
 apply plugin: "com.facebook.react.rootproject"
+

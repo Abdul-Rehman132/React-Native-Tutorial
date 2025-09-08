@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "483769965938",
+    "project_id": "mafirebase132",
+    "storage_bucket": "mafirebase132.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483769965938:android:e731429d3c64e183dd11eb",
+        "android_client_info": {
+          "package_name": "com.maniproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdlqhPPPQCLA0QdTbhJsEsT7F-7CfCavo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
